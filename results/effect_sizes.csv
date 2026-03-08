@@ -1,0 +1,7 @@
+metric,cohens_d,magnitude,mean_full,std_full,mean_baseline,std_baseline
+defect_detection_rate,0.0405,negligible,61.366,15.231,60.736,15.84
+repeated_incident_rate,-0.0266,negligible,4.928,10.571,5.232,12.143
+stale_artifact_incidents,-0.1179,negligible,0.962,0.675,1.044,0.719
+mttr_minutes,-0.8627,large,44.593,7.818,51.021,7.064
+test_suite_minutes,0.0031,negligible,63.666,23.819,63.591,23.768
+governance_score,1.2955,large,9.093,0.634,8.256,0.659

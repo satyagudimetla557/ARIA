@@ -1,0 +1,451 @@
+app_id,app_name,config_id,replication,defect_detection_rate,repeated_incident_rate,stale_artifact_incidents,mttr_minutes,test_suite_minutes,total_deployments,total_incidents,total_afp_signals,total_afp_rejected,governance_score
+signal,Signal Android,afp_full,0,41.6667,0.0,1.3072,40.6071,54.7849,153,8,3,4,8.29
+signal,Signal Android,afp_full,1,55.5556,0.0,0.6803,49.4304,54.5743,147,5,3,1,9.25
+signal,Signal Android,afp_full,2,62.5,0.0,1.6575,51.8434,54.62,181,6,1,2,8.0
+signal,Signal Android,afp_full,3,50.0,0.0,0.5747,37.7359,54.7258,174,3,3,0,10.0
+signal,Signal Android,afp_full,4,60.0,0.0,1.1111,49.8674,54.6203,180,6,1,3,7.75
+signal,Signal Android,afp_full,5,38.4615,25.0,2.1739,41.1625,54.7376,184,8,6,2,9.25
+signal,Signal Android,afp_full,6,83.3333,0.0,0.0,49.0564,54.6021,175,1,1,0,10.0
+signal,Signal Android,afp_full,7,25.0,0.0,0.5917,46.0812,54.691,169,8,4,2,9.0
+signal,Signal Android,afp_full,8,72.7273,0.0,1.2195,45.4431,54.6935,164,5,2,1,9.0
+signal,Signal Android,afp_full,9,63.6364,0.0,0.4926,47.6619,54.6591,203,6,4,0,10.0
+signal,Signal Android,afp_full,10,83.3333,0.0,0.0,25.2825,54.6795,176,2,2,0,10.0
+signal,Signal Android,afp_full,11,77.7778,0.0,1.1561,46.6242,54.7443,173,4,2,0,10.0
+signal,Signal Android,afp_full,12,70.0,0.0,1.0695,50.6764,54.5885,187,5,2,1,9.0
+signal,Signal Android,afp_full,13,66.6667,0.0,0.5405,51.9375,54.7024,185,7,3,1,9.25
+signal,Signal Android,afp_full,14,44.4444,0.0,0.578,41.6952,54.5594,173,5,3,2,8.8
+signal,Signal Android,afp_full,15,88.8889,0.0,0.0,52.4683,54.7201,164,5,1,0,10.0
+signal,Signal Android,afp_full,16,44.4444,0.0,0.6623,48.261,54.826,151,7,2,3,8.2
+signal,Signal Android,afp_full,17,60.0,0.0,0.0,48.876,54.6252,172,5,3,1,9.25
+signal,Signal Android,afp_full,18,38.4615,12.5,2.7174,44.2651,54.5099,184,12,6,2,9.25
+signal,Signal Android,afp_full,19,68.4211,0.0,1.1429,37.4974,54.6973,175,6,4,2,9.0
+signal,Signal Android,afp_full,20,73.6842,0.0,0.5155,53.9391,54.5732,194,11,4,1,9.4
+signal,Signal Android,afp_full,21,50.0,0.0,1.7544,35.1434,54.4488,171,5,3,2,8.8
+signal,Signal Android,afp_full,22,33.3333,0.0,2.2989,35.3075,54.7941,174,7,5,1,9.5
+signal,Signal Android,afp_full,23,75.0,0.0,1.105,52.4431,54.5655,181,7,2,1,9.0
+signal,Signal Android,afp_full,24,70.5882,0.0,1.6854,40.363,54.6916,178,6,3,2,8.8
+signal,Signal Android,afp_full,25,38.4615,0.0,1.7442,50.5801,54.6134,172,11,4,4,8.5
+signal,Signal Android,afp_full,26,60.0,0.0,1.7647,46.6659,54.6784,170,7,1,3,7.75
+signal,Signal Android,afp_full,27,80.0,0.0,0.0,38.7954,54.5079,168,4,3,0,10.0
+signal,Signal Android,afp_full,28,50.0,16.6667,1.8987,38.3494,54.6117,158,7,3,3,8.5
+signal,Signal Android,afp_full,29,66.6667,0.0,0.5988,50.4073,54.6543,167,6,2,1,9.0
+signal,Signal Android,no_decay,0,45.4545,0.0,1.0989,40.4083,57.0568,182,7,4,2,7.8
+signal,Signal Android,no_decay,1,66.6667,0.0,0.6329,43.295,55.9198,158,3,2,0,8.8
+signal,Signal Android,no_decay,2,75.0,0.0,0.5848,54.5201,58.337,171,5,3,0,8.8
+signal,Signal Android,no_decay,3,77.7778,0.0,0.5208,46.5181,55.909,192,5,2,0,8.8
+signal,Signal Android,no_decay,4,50.0,0.0,0.5882,42.5292,56.57,170,8,3,3,7.3
+signal,Signal Android,no_decay,5,25.0,0.0,1.6949,47.5297,56.3969,177,8,4,2,7.8
+signal,Signal Android,no_decay,6,71.4286,0.0,0.6667,43.4729,56.3669,150,3,1,1,7.3
+signal,Signal Android,no_decay,7,66.6667,0.0,1.7045,34.4221,57.7925,176,5,4,1,8.2
+signal,Signal Android,no_decay,8,62.5,0.0,0.6452,50.3248,54.8973,155,4,1,2,6.8
+signal,Signal Android,no_decay,9,62.5,0.0,0.5556,50.9312,56.7951,180,5,2,1,7.8
+signal,Signal Android,no_decay,10,69.2308,0.0,1.7241,37.3479,55.7566,174,5,2,2,7.3
+signal,Signal Android,no_decay,11,58.3333,0.0,1.0638,45.7738,57.3717,188,9,4,1,8.2
+signal,Signal Android,no_decay,12,57.1429,0.0,0.6494,58.0595,56.4535,154,6,3,0,8.8
+signal,Signal Android,no_decay,13,75.0,0.0,0.6024,51.6004,54.8613,166,7,1,1,7.3
+signal,Signal Android,no_decay,14,63.6364,0.0,1.0811,53.4292,55.4509,185,9,1,3,6.55
+signal,Signal Android,no_decay,15,28.5714,0.0,1.9481,49.6057,55.9772,154,7,2,3,7.0
+signal,Signal Android,no_decay,16,58.3333,0.0,1.875,47.7473,57.6734,160,7,3,2,7.6
+signal,Signal Android,no_decay,17,50.0,0.0,1.1494,44.77,55.9284,174,6,2,2,7.3
+signal,Signal Android,no_decay,18,70.5882,0.0,1.1696,40.4791,56.2487,171,5,4,1,8.2
+signal,Signal Android,no_decay,19,66.6667,0.0,1.1429,40.6873,56.6978,175,7,3,2,7.6
+signal,Signal Android,no_decay,20,36.3636,0.0,2.139,44.0097,56.4753,187,8,4,3,7.51
+signal,Signal Android,no_decay,21,71.4286,0.0,0.625,50.2618,55.6231,160,8,3,1,8.05
+signal,Signal Android,no_decay,22,50.0,0.0,0.6024,35.5151,56.6008,166,3,3,0,8.8
+signal,Signal Android,no_decay,23,80.0,0.0,0.5525,45.5451,55.0087,181,3,2,0,8.8
+signal,Signal Android,no_decay,24,55.5556,0.0,1.9481,40.5133,56.2309,154,5,2,2,7.3
+signal,Signal Android,no_decay,25,75.0,0.0,1.1561,45.6833,56.0569,173,3,1,1,7.3
+signal,Signal Android,no_decay,26,50.0,16.6667,1.1173,48.5963,58.65,179,7,5,1,8.3
+signal,Signal Android,no_decay,27,50.0,40.0,0.5882,39.3658,55.8554,170,6,2,3,7.0
+signal,Signal Android,no_decay,28,63.6364,0.0,0.6024,43.0785,55.6671,166,6,2,2,7.3
+signal,Signal Android,no_decay,29,64.2857,0.0,1.7647,49.9028,56.5482,170,8,3,2,7.6
+signal,Signal Android,no_threshold,0,45.4545,0.0,0.5348,47.8698,54.6664,187,8,6,0,10.0
+signal,Signal Android,no_threshold,1,53.8462,16.6667,1.1236,41.0868,54.6797,178,8,6,0,10.0
+signal,Signal Android,no_threshold,2,60.0,0.0,1.7143,44.1492,54.7289,175,7,6,0,10.0
+signal,Signal Android,no_threshold,3,90.9091,0.0,0.0,60.8295,54.6642,188,4,1,0,10.0
+signal,Signal Android,no_threshold,4,57.1429,0.0,1.2821,45.1861,54.7773,156,10,6,0,10.0
+signal,Signal Android,no_threshold,5,50.0,0.0,0.5587,48.2338,54.7314,179,5,3,0,10.0
+signal,Signal Android,no_threshold,6,60.0,0.0,2.0134,30.0097,54.7934,149,4,4,0,10.0
+signal,Signal Android,no_threshold,7,63.6364,0.0,2.439,29.8338,54.6309,164,4,4,0,10.0
+signal,Signal Android,no_threshold,8,41.6667,0.0,1.7857,38.0288,54.7193,168,9,7,0,10.0
+signal,Signal Android,no_threshold,9,66.6667,0.0,0.625,48.8071,54.4361,160,3,2,0,10.0
+signal,Signal Android,no_threshold,10,64.2857,0.0,1.0753,40.3968,54.621,186,7,5,0,10.0
+signal,Signal Android,no_threshold,11,88.8889,0.0,0.0,52.6886,54.625,176,3,1,0,10.0
+signal,Signal Android,no_threshold,12,55.5556,0.0,0.6024,47.2806,54.6402,166,6,4,0,10.0
+signal,Signal Android,no_threshold,13,63.6364,0.0,1.7045,43.6355,54.7727,176,6,4,0,10.0
+signal,Signal Android,no_threshold,14,46.6667,0.0,2.4691,41.4789,54.8354,162,9,8,0,10.0
+signal,Signal Android,no_threshold,15,80.0,0.0,0.0,50.8129,54.7495,186,3,2,0,10.0
+signal,Signal Android,no_threshold,16,76.9231,0.0,0.6579,49.4122,54.6788,152,3,3,0,10.0
+signal,Signal Android,no_threshold,17,44.4444,0.0,2.3392,40.9696,54.722,171,7,5,0,10.0
+signal,Signal Android,no_threshold,18,42.8571,50.0,1.2739,40.8931,54.6562,157,6,4,0,10.0
+signal,Signal Android,no_threshold,19,75.0,0.0,0.0,50.2556,54.5535,156,4,1,0,10.0
+signal,Signal Android,no_threshold,20,61.5385,0.0,0.6173,36.8099,54.796,162,6,5,0,10.0
+signal,Signal Android,no_threshold,21,70.0,0.0,1.2579,34.9043,54.5586,159,3,3,0,10.0
+signal,Signal Android,no_threshold,22,75.0,0.0,0.5348,47.4905,54.6232,187,5,3,0,10.0
+signal,Signal Android,no_threshold,23,61.5385,0.0,0.5814,42.0954,54.9191,172,8,5,0,10.0
+signal,Signal Android,no_threshold,24,78.5714,0.0,1.1429,43.1182,54.7048,175,4,3,0,10.0
+signal,Signal Android,no_threshold,25,76.9231,33.3333,0.565,51.8638,54.5813,177,6,3,0,10.0
+signal,Signal Android,no_threshold,26,100.0,0.0,0.0,53.1069,54.5233,164,4,0,0,9.5
+signal,Signal Android,no_threshold,27,54.5455,0.0,1.1111,40.7552,54.8164,180,6,5,0,10.0
+signal,Signal Android,no_threshold,28,63.6364,0.0,0.0,47.6559,54.5986,171,5,4,0,10.0
+signal,Signal Android,no_threshold,29,64.2857,0.0,2.3121,40.0076,54.7456,173,7,5,0,10.0
+signal,Signal Android,no_audit,0,57.1429,0.0,0.565,29.6925,54.5695,177,3,2,1,6.0
+signal,Signal Android,no_audit,1,66.6667,0.0,1.8182,45.7718,54.6849,165,7,3,0,7.0
+signal,Signal Android,no_audit,2,36.3636,0.0,1.3158,48.7101,54.7051,152,9,4,3,5.71
+signal,Signal Android,no_audit,3,66.6667,0.0,1.2658,42.496,54.8191,158,5,2,2,3.5
+signal,Signal Android,no_audit,4,66.6667,0.0,1.1905,41.5382,54.787,168,8,3,1,6.25
+signal,Signal Android,no_audit,5,66.6667,0.0,0.5882,46.9002,54.5463,170,2,1,1,3.5
+signal,Signal Android,no_audit,6,36.3636,0.0,2.8777,52.4198,54.7669,139,12,5,2,6.14
+signal,Signal Android,no_audit,7,42.8571,0.0,0.0,42.5668,54.7304,141,5,3,1,6.25
+signal,Signal Android,no_audit,8,42.8571,0.0,1.6043,38.0563,54.6161,187,6,3,1,6.25
+signal,Signal Android,no_audit,9,42.8571,0.0,0.6329,50.5701,54.5937,158,6,2,2,5.5
+signal,Signal Android,no_audit,10,80.0,0.0,0.6757,55.3148,54.6503,148,6,0,2,6.5
+signal,Signal Android,no_audit,11,71.4286,0.0,0.5952,39.6107,54.5355,168,3,2,0,7.0
+signal,Signal Android,no_audit,12,50.0,0.0,2.2857,50.1854,54.6148,175,7,3,2,5.8
+signal,Signal Android,no_audit,13,87.5,0.0,0.0,52.4664,54.4465,164,3,1,0,5.0
+signal,Signal Android,no_audit,14,60.0,0.0,0.0,53.9487,54.7428,176,5,2,2,5.5
+signal,Signal Android,no_audit,15,90.0,0.0,0.5747,56.6225,54.7516,174,3,1,0,7.0
+signal,Signal Android,no_audit,16,75.0,0.0,0.0,47.2325,54.6297,145,2,1,0,7.0
+signal,Signal Android,no_audit,17,55.5556,0.0,1.1494,40.7057,54.8098,174,5,3,1,6.25
+signal,Signal Android,no_audit,18,63.6364,0.0,1.1364,49.5557,54.795,176,6,2,2,5.5
+signal,Signal Android,no_audit,19,57.1429,0.0,0.5464,54.3878,54.6258,183,7,1,2,5.0
+signal,Signal Android,no_audit,20,84.6154,0.0,0.5682,58.628,54.7368,176,7,2,0,7.0
+signal,Signal Android,no_audit,21,68.75,0.0,0.5263,41.6023,54.7224,190,6,3,2,5.8
+signal,Signal Android,no_audit,22,75.0,0.0,1.2346,46.1432,54.6167,162,3,1,1,5.5
+signal,Signal Android,no_audit,23,50.0,0.0,1.3158,44.5323,54.7214,152,11,3,2,3.8
+signal,Signal Android,no_audit,24,37.5,0.0,2.2099,45.1043,54.707,181,7,4,1,6.4
+signal,Signal Android,no_audit,25,72.7273,0.0,0.6667,42.2756,54.7952,150,3,3,0,7.0
+signal,Signal Android,no_audit,26,44.4444,0.0,2.2222,35.2059,54.666,180,5,3,2,5.8
+signal,Signal Android,no_audit,27,10.0,11.1111,4.1667,43.6302,54.8929,168,13,6,3,6.0
+signal,Signal Android,no_audit,28,100.0,0.0,0.0,61.8139,54.4732,174,6,0,0,6.5
+signal,Signal Android,no_audit,29,58.3333,20.0,0.0,44.07,54.704,157,8,3,2,5.8
+signal,Signal Android,afp_disabled,0,76.9231,0.0,0.5917,48.8679,54.6027,169,3,0,0,8.5
+signal,Signal Android,afp_disabled,1,12.5,28.5714,0.0,51.9428,54.7467,165,8,0,0,8.5
+signal,Signal Android,afp_disabled,2,50.0,0.0,1.5957,47.1174,54.6232,188,8,0,0,8.5
+signal,Signal Android,afp_disabled,3,60.0,0.0,1.1494,56.2341,54.5695,174,8,0,0,8.5
+signal,Signal Android,afp_disabled,4,50.0,0.0,1.3333,45.1637,54.5382,150,3,0,0,8.5
+signal,Signal Android,afp_disabled,5,62.5,0.0,1.25,58.6489,54.6525,160,5,0,0,8.5
+signal,Signal Android,afp_disabled,6,58.3333,0.0,2.3669,46.6936,54.6685,169,5,0,0,8.5
+signal,Signal Android,afp_disabled,7,62.5,0.0,1.8405,53.3293,54.5958,163,9,0,0,8.5
+signal,Signal Android,afp_disabled,8,50.0,0.0,1.6575,50.8584,54.5254,181,7,0,0,8.5
+signal,Signal Android,afp_disabled,9,42.1053,9.0909,3.9548,50.2643,54.6568,177,14,0,0,6.5
+signal,Signal Android,afp_disabled,10,50.0,0.0,1.1696,56.0394,54.6391,171,8,0,0,8.5
+signal,Signal Android,afp_disabled,11,56.25,0.0,2.5907,46.4869,54.6363,193,9,0,0,8.5
+signal,Signal Android,afp_disabled,12,66.6667,0.0,2.2222,51.8247,54.5514,180,7,0,0,8.5
+signal,Signal Android,afp_disabled,13,36.3636,0.0,1.1976,50.8689,54.6479,167,9,0,0,6.5
+signal,Signal Android,afp_disabled,14,50.0,0.0,0.5747,55.2931,54.4388,174,9,0,0,8.5
+signal,Signal Android,afp_disabled,15,100.0,0.0,0.0,0.0,54.5428,142,0,0,0,8.5
+signal,Signal Android,afp_disabled,16,38.4615,0.0,2.439,51.1848,54.7122,164,11,0,0,8.5
+signal,Signal Android,afp_disabled,17,60.0,0.0,3.1056,49.157,54.578,161,8,0,0,8.5
+signal,Signal Android,afp_disabled,18,61.5385,0.0,1.1905,55.9172,54.5691,168,6,0,0,8.5
+signal,Signal Android,afp_disabled,19,33.3333,0.0,1.1905,43.3766,54.6492,168,8,0,0,8.5
+signal,Signal Android,afp_disabled,20,66.6667,0.0,0.6061,47.1095,54.6071,165,4,0,0,8.5
+signal,Signal Android,afp_disabled,21,60.0,16.6667,1.1628,45.0177,54.5671,172,7,0,0,6.5
+signal,Signal Android,afp_disabled,22,80.0,0.0,1.1561,48.9945,54.6079,173,4,0,0,8.5
+signal,Signal Android,afp_disabled,23,60.0,0.0,0.0,52.0648,54.6555,176,8,0,0,8.5
+signal,Signal Android,afp_disabled,24,53.8462,0.0,1.1905,51.4787,54.5768,168,7,0,0,8.5
+signal,Signal Android,afp_disabled,25,83.3333,0.0,0.0,49.7111,54.6706,171,7,0,0,8.5
+signal,Signal Android,afp_disabled,26,72.7273,0.0,0.6494,44.3869,54.5688,154,6,0,0,8.5
+signal,Signal Android,afp_disabled,27,50.0,0.0,0.5291,52.258,54.5083,189,8,0,0,8.5
+signal,Signal Android,afp_disabled,28,66.6667,0.0,1.2658,44.372,54.4621,158,4,0,0,8.5
+signal,Signal Android,afp_disabled,29,66.6667,0.0,0.578,53.6845,54.5949,173,7,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_full,0,51.8519,7.6923,0.8499,48.5448,96.2409,353,18,11,2,9.54
+fenix,Firefox for Android (Fenix),afp_full,1,63.3333,36.3636,0.8403,44.0282,96.0802,357,12,6,5,8.64
+fenix,Firefox for Android (Fenix),afp_full,2,62.5,0.0,0.5181,41.3711,96.1794,386,9,5,1,9.5
+fenix,Firefox for Android (Fenix),afp_full,3,58.6207,0.0,1.8072,38.3229,96.0874,332,14,8,4,9.0
+fenix,Firefox for Android (Fenix),afp_full,4,66.6667,10.0,0.3135,46.8167,95.7391,319,12,4,6,8.2
+fenix,Firefox for Android (Fenix),afp_full,5,66.6667,0.0,0.5935,54.5504,95.9621,337,15,6,4,8.8
+fenix,Firefox for Android (Fenix),afp_full,6,65.625,18.1818,1.1765,47.8734,96.0536,340,20,10,1,9.73
+fenix,Firefox for Android (Fenix),afp_full,7,66.6667,11.1111,1.1173,49.1599,96.1807,358,17,8,1,9.67
+fenix,Firefox for Android (Fenix),afp_full,8,58.8235,0.0,1.5106,47.5042,96.2509,331,19,10,4,9.14
+fenix,Firefox for Android (Fenix),afp_full,9,62.5,0.0,0.2833,44.9035,96.1915,353,18,12,3,9.4
+fenix,Firefox for Android (Fenix),afp_full,10,56.0,18.1818,0.0,46.4471,95.9373,337,14,4,7,8.09
+fenix,Firefox for Android (Fenix),afp_full,11,67.6471,18.1818,0.7614,51.8023,96.0702,394,18,7,4,8.91
+fenix,Firefox for Android (Fenix),afp_full,12,76.0,50.0,0.6757,41.9809,96.109,296,8,4,2,9.0
+fenix,Firefox for Android (Fenix),afp_full,13,62.5,0.0,0.2882,49.2168,96.0797,347,15,5,4,8.67
+fenix,Firefox for Android (Fenix),afp_full,14,46.6667,12.5,1.8692,47.4647,96.265,321,24,10,6,8.88
+fenix,Firefox for Android (Fenix),afp_full,15,73.0769,0.0,0.6154,51.643,96.201,325,12,5,2,9.14
+fenix,Firefox for Android (Fenix),afp_full,16,65.3846,22.2222,0.9772,49.6702,96.231,307,15,8,1,9.67
+fenix,Firefox for Android (Fenix),afp_full,17,52.0,0.0,1.2739,44.3963,96.3358,314,13,9,3,9.25
+fenix,Firefox for Android (Fenix),afp_full,18,64.7059,25.0,1.4451,49.2508,96.2143,346,16,7,5,8.75
+fenix,Firefox for Android (Fenix),afp_full,19,50.0,0.0,1.194,45.5695,96.017,335,18,6,5,8.64
+fenix,Firefox for Android (Fenix),afp_full,20,53.5714,15.3846,0.3049,46.8451,96.2129,328,18,9,4,9.08
+fenix,Firefox for Android (Fenix),afp_full,21,84.6154,0.0,0.5797,52.1255,96.1863,345,10,1,3,7.75
+fenix,Firefox for Android (Fenix),afp_full,22,45.1613,17.6471,1.7094,45.1186,96.1865,351,25,12,5,9.12
+fenix,Firefox for Android (Fenix),afp_full,23,46.875,0.0,1.8519,43.2679,96.407,324,22,12,5,9.12
+fenix,Firefox for Android (Fenix),afp_full,24,66.6667,0.0,1.227,43.2544,95.9371,326,12,6,2,9.25
+fenix,Firefox for Android (Fenix),afp_full,25,62.069,0.0,0.6079,45.7307,96.1864,329,14,4,7,8.09
+fenix,Firefox for Android (Fenix),afp_full,26,72.0,0.0,0.8475,50.0751,95.9871,354,7,4,3,8.71
+fenix,Firefox for Android (Fenix),afp_full,27,70.5882,0.0,0.5698,42.6138,95.9035,351,6,2,3,8.2
+fenix,Firefox for Android (Fenix),afp_full,28,66.6667,0.0,1.5576,42.6446,95.8362,321,14,6,3,9.0
+fenix,Firefox for Android (Fenix),afp_full,29,62.5,0.0,1.9934,44.368,96.1072,301,17,10,2,9.5
+fenix,Firefox for Android (Fenix),no_decay,0,65.5172,0.0,1.3774,43.1799,101.3599,363,13,6,4,7.6
+fenix,Firefox for Android (Fenix),no_decay,1,52.381,0.0,0.5405,48.9397,99.1601,370,15,5,5,7.3
+fenix,Firefox for Android (Fenix),no_decay,2,71.875,0.0,0.2793,49.3564,104.0498,358,17,6,3,7.8
+fenix,Firefox for Android (Fenix),no_decay,3,58.0645,0.0,1.2539,49.4211,105.6862,319,21,10,3,8.11
+fenix,Firefox for Android (Fenix),no_decay,4,54.5455,0.0,0.5988,50.5972,101.4562,334,16,8,2,8.2
+fenix,Firefox for Android (Fenix),no_decay,5,58.0645,7.6923,0.8499,47.2511,100.0275,353,19,7,6,7.42
+fenix,Firefox for Android (Fenix),no_decay,6,60.8696,11.1111,0.8798,47.6936,97.7715,341,13,3,6,6.8
+fenix,Firefox for Android (Fenix),no_decay,7,75.0,16.6667,0.5479,44.1685,101.5254,365,11,6,0,8.8
+fenix,Firefox for Android (Fenix),no_decay,8,56.0,0.0,0.8475,50.5623,101.2225,354,20,7,4,7.71
+fenix,Firefox for Android (Fenix),no_decay,9,70.0,0.0,0.2801,48.4298,99.4102,357,9,4,2,7.8
+fenix,Firefox for Android (Fenix),no_decay,10,53.3333,14.2857,1.5385,37.0264,103.0911,325,18,13,1,8.59
+fenix,Firefox for Android (Fenix),no_decay,11,57.1429,13.3333,2.0468,48.4158,101.9773,342,19,9,6,7.6
+fenix,Firefox for Android (Fenix),no_decay,12,66.6667,8.3333,0.8219,50.6366,99.6408,365,20,7,5,7.55
+fenix,Firefox for Android (Fenix),no_decay,13,65.2174,0.0,0.5882,52.7973,100.3176,340,16,3,5,6.93
+fenix,Firefox for Android (Fenix),no_decay,14,93.75,0.0,0.2732,43.6263,96.1929,366,6,1,1,7.3
+fenix,Firefox for Android (Fenix),no_decay,15,67.7419,10.0,1.1429,46.8259,100.013,350,12,6,4,7.6
+fenix,Firefox for Android (Fenix),no_decay,16,78.125,0.0,1.4045,46.8469,98.7647,356,12,4,3,7.51
+fenix,Firefox for Android (Fenix),no_decay,17,54.5455,0.0,1.1527,42.7255,100.6083,347,15,8,2,8.2
+fenix,Firefox for Android (Fenix),no_decay,18,69.5652,0.0,0.8403,41.5441,100.3254,357,9,5,2,7.94
+fenix,Firefox for Android (Fenix),no_decay,19,64.0,11.1111,0.554,52.347,98.912,361,12,5,4,7.47
+fenix,Firefox for Android (Fenix),no_decay,20,82.6087,0.0,0.0,54.6599,97.1477,344,13,3,1,8.05
+fenix,Firefox for Android (Fenix),no_decay,21,70.0,0.0,0.9288,53.5445,97.5522,323,13,2,4,6.8
+fenix,Firefox for Android (Fenix),no_decay,22,63.3333,0.0,0.8219,46.9911,99.9571,365,22,8,3,7.98
+fenix,Firefox for Android (Fenix),no_decay,23,61.5385,0.0,1.9337,48.353,99.8959,362,22,8,2,8.2
+fenix,Firefox for Android (Fenix),no_decay,24,68.75,0.0,0.5731,45.8202,102.2821,349,15,8,2,8.2
+fenix,Firefox for Android (Fenix),no_decay,25,66.6667,0.0,1.1494,50.1205,98.108,348,14,5,4,7.47
+fenix,Firefox for Android (Fenix),no_decay,26,75.0,0.0,0.6098,47.8576,98.6571,328,9,4,2,7.8
+fenix,Firefox for Android (Fenix),no_decay,27,74.1935,37.5,0.838,42.0045,98.9895,358,11,7,1,8.43
+fenix,Firefox for Android (Fenix),no_decay,28,66.6667,0.0,0.5952,46.6075,99.5212,336,13,6,2,8.05
+fenix,Firefox for Android (Fenix),no_decay,29,64.2857,20.0,0.5479,48.7407,103.7021,365,21,8,2,8.2
+fenix,Firefox for Android (Fenix),no_threshold,0,69.2308,12.5,0.2591,51.6602,96.1807,386,15,8,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,1,55.5556,8.3333,1.2195,44.6122,95.9385,328,15,12,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,2,71.4286,0.0,0.2941,52.1957,95.895,340,10,6,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,3,81.4815,0.0,0.8264,49.7295,95.9609,363,8,5,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,4,76.9231,0.0,0.627,48.3722,95.9911,319,12,6,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,5,64.0,22.2222,0.304,49.9041,96.1107,329,15,9,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,6,72.7273,0.0,0.597,58.3016,96.0437,335,11,6,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,7,80.0,0.0,0.8333,44.5434,96.0957,360,9,6,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,8,45.8333,0.0,0.5952,48.033,96.2873,336,22,13,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,9,71.875,11.1111,0.8772,39.7862,96.2418,342,11,9,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,10,44.7368,14.2857,2.3529,41.6751,96.5144,340,25,21,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,11,70.0,11.1111,1.4368,46.2054,96.1053,348,13,9,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,12,66.6667,0.0,0.8596,47.0552,96.0038,349,18,12,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,13,72.7273,0.0,0.5618,44.6608,96.1047,356,8,6,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,14,63.6364,0.0,0.8876,44.1028,96.3251,338,18,12,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,15,57.1429,0.0,1.7045,43.2748,96.251,352,23,18,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,16,48.1481,21.4286,1.5106,42.4863,96.2271,331,20,14,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,17,56.0,0.0,0.9434,48.5641,96.2644,318,17,11,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,18,54.5455,0.0,1.2048,43.2641,96.0571,332,14,10,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,19,77.2727,0.0,0.8403,45.915,96.2258,357,11,5,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,20,72.0,14.2857,1.2945,47.1511,95.988,309,11,7,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,21,61.5385,10.0,0.8264,48.0837,96.3318,363,15,10,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,22,62.963,40.0,1.4164,38.6365,96.5629,353,14,10,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,23,57.1429,0.0,0.5391,46.1028,96.4223,371,17,12,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,24,58.8235,0.0,1.1628,47.3322,96.1015,344,21,14,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,25,57.1429,13.3333,1.7804,36.8434,96.2104,337,16,15,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,26,62.5,33.3333,0.0,43.5724,96.4335,322,16,9,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,27,66.6667,0.0,0.6079,46.631,95.9139,329,15,11,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,28,62.5,0.0,1.7647,45.6144,96.1503,340,18,9,0,10.0
+fenix,Firefox for Android (Fenix),no_threshold,29,59.2593,0.0,1.0989,45.8688,96.3363,364,18,11,0,10.0
+fenix,Firefox for Android (Fenix),no_audit,0,56.6667,7.6923,1.2438,41.7286,95.997,402,15,6,7,5.38
+fenix,Firefox for Android (Fenix),no_audit,1,75.0,0.0,0.8523,50.8062,96.0228,352,14,5,3,5.88
+fenix,Firefox for Android (Fenix),no_audit,2,51.4286,5.8824,0.8152,45.8875,96.2122,368,24,13,4,6.29
+fenix,Firefox for Android (Fenix),no_audit,3,56.7568,12.5,1.4749,42.2415,96.3914,339,22,12,4,6.25
+fenix,Firefox for Android (Fenix),no_audit,4,60.8696,33.3333,0.5848,45.6442,95.9975,342,15,6,3,6.0
+fenix,Firefox for Android (Fenix),no_audit,5,61.1111,0.0,0.5865,51.6255,95.9543,341,10,5,2,6.14
+fenix,Firefox for Android (Fenix),no_audit,6,66.6667,0.0,0.885,45.9273,95.9899,339,16,7,2,6.33
+fenix,Firefox for Android (Fenix),no_audit,7,60.8696,33.3333,0.8547,51.891,96.4164,351,15,7,2,4.33
+fenix,Firefox for Android (Fenix),no_audit,8,47.8261,0.0,0.5682,44.5288,96.2453,352,18,10,2,6.5
+fenix,Firefox for Android (Fenix),no_audit,9,65.3846,0.0,0.5747,41.456,95.9468,348,14,8,1,6.67
+fenix,Firefox for Android (Fenix),no_audit,10,50.0,0.0,0.7653,43.1388,95.7916,392,16,8,4,4.0
+fenix,Firefox for Android (Fenix),no_audit,11,61.1111,0.0,0.9009,46.9035,96.1071,333,11,6,1,6.57
+fenix,Firefox for Android (Fenix),no_audit,12,76.9231,0.0,0.831,47.604,95.8955,361,13,4,2,6.0
+fenix,Firefox for Android (Fenix),no_audit,13,71.4286,20.0,0.8646,45.3833,96.2399,347,12,7,3,6.1
+fenix,Firefox for Android (Fenix),no_audit,14,69.5652,0.0,0.542,57.17,95.9752,369,17,5,2,6.14
+fenix,Firefox for Android (Fenix),no_audit,15,68.75,50.0,1.0989,47.6232,96.1956,364,15,4,6,5.2
+fenix,Firefox for Android (Fenix),no_audit,16,63.6364,33.3333,0.2857,46.7313,96.0131,350,19,8,4,4.0
+fenix,Firefox for Android (Fenix),no_audit,17,35.0,0.0,1.4286,48.0483,96.0742,350,19,10,3,4.31
+fenix,Firefox for Android (Fenix),no_audit,18,84.2105,33.3333,0.5988,49.6028,96.2074,334,6,3,0,7.0
+fenix,Firefox for Android (Fenix),no_audit,19,58.3333,10.0,0.8043,51.4624,96.0853,373,16,6,4,5.8
+fenix,Firefox for Android (Fenix),no_audit,20,54.1667,0.0,0.6515,47.0533,96.069,307,18,10,1,6.73
+fenix,Firefox for Android (Fenix),no_audit,21,66.6667,45.4545,1.2422,48.6689,96.0155,322,18,7,4,5.91
+fenix,Firefox for Android (Fenix),no_audit,22,50.0,0.0,1.7391,48.6427,96.1976,345,21,8,8,5.5
+fenix,Firefox for Android (Fenix),no_audit,23,68.9655,11.1111,0.5348,46.2691,96.2843,374,13,6,3,6.0
+fenix,Firefox for Android (Fenix),no_audit,24,59.0909,0.0,0.9259,48.748,95.9646,324,15,7,2,4.33
+fenix,Firefox for Android (Fenix),no_audit,25,52.1739,9.0909,0.8955,50.9422,96.004,335,20,6,5,5.64
+fenix,Firefox for Android (Fenix),no_audit,26,76.6667,28.5714,0.2915,45.0276,95.9155,343,12,3,4,5.29
+fenix,Firefox for Android (Fenix),no_audit,27,53.125,33.3333,1.6713,43.9986,96.1343,359,20,11,4,6.2
+fenix,Firefox for Android (Fenix),no_audit,28,65.625,0.0,0.8824,49.3719,96.2019,340,16,7,4,3.91
+fenix,Firefox for Android (Fenix),no_audit,29,69.4444,9.0909,1.7045,49.3317,96.0612,352,21,9,2,6.45
+fenix,Firefox for Android (Fenix),afp_disabled,0,55.5556,0.0,1.2739,52.5844,95.8612,314,15,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,1,69.4444,9.0909,1.1268,55.5877,95.7945,355,20,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,2,70.5882,0.0,0.5935,52.6968,95.9968,337,8,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,3,60.0,10.0,0.8955,54.626,96.0511,335,15,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,4,60.0,0.0,0.6645,53.6904,95.9868,301,13,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,5,80.0,0.0,0.0,51.3797,96.0019,325,9,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,6,64.7059,8.3333,0.5666,56.8204,96.0548,353,18,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,7,58.0645,7.6923,1.2085,47.7242,95.8737,331,16,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,8,66.6667,0.0,0.8824,52.4443,95.9709,340,12,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,9,64.0,33.3333,0.8929,52.0613,96.2141,336,10,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,10,60.8696,0.0,1.3029,53.3948,96.0873,307,15,0,0,6.5
+fenix,Firefox for Android (Fenix),afp_disabled,11,79.1667,0.0,0.9259,50.6695,95.7401,324,10,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,12,66.6667,0.0,0.6006,54.8978,96.0199,333,18,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,13,69.697,0.0,0.8696,48.3938,95.9025,345,13,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,14,70.0,0.0,0.885,58.7546,95.9629,339,17,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,15,70.3704,0.0,0.5525,52.5376,96.1772,362,15,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,16,74.1935,0.0,0.5698,48.6984,96.1831,351,10,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,17,68.5714,0.0,0.8746,52.9833,95.9867,343,14,0,0,6.5
+fenix,Firefox for Android (Fenix),afp_disabled,18,44.4444,20.0,0.3145,54.9269,96.1577,318,15,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,19,60.6061,0.0,1.4286,48.456,95.8693,350,20,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,20,62.5,33.3333,0.8547,59.1304,95.9877,351,17,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,21,63.6364,0.0,0.9524,51.9149,95.8837,315,11,0,0,6.5
+fenix,Firefox for Android (Fenix),afp_disabled,22,54.1667,18.1818,1.5823,55.7221,95.7012,316,14,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,23,48.3871,37.5,0.5935,56.5544,95.8699,337,25,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,24,58.8235,0.0,0.3247,51.8623,95.9138,308,10,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,25,67.7419,20.0,0.8475,52.5278,95.9931,354,19,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,26,65.2174,0.0,0.5479,50.0618,95.8405,365,12,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,27,57.1429,0.0,1.2461,55.4098,95.8951,321,17,0,0,6.5
+fenix,Firefox for Android (Fenix),afp_disabled,28,62.1622,7.1429,1.2346,57.5864,96.2867,324,21,0,0,8.5
+fenix,Firefox for Android (Fenix),afp_disabled,29,56.0,0.0,0.2841,54.1884,95.7686,352,19,0,0,8.5
+wikipedia,Wikipedia Android,afp_full,0,63.6364,0.0,0.0,43.6513,40.2808,162,5,4,0,10.0
+wikipedia,Wikipedia Android,afp_full,1,55.5556,0.0,0.6061,37.1747,40.4248,165,5,4,0,10.0
+wikipedia,Wikipedia Android,afp_full,2,81.8182,0.0,1.0417,47.0929,40.1783,192,2,1,1,8.5
+wikipedia,Wikipedia Android,afp_full,3,42.8571,0.0,2.439,48.9664,40.2666,164,7,2,2,8.5
+wikipedia,Wikipedia Android,afp_full,4,66.6667,0.0,0.5848,44.5005,40.2686,171,3,1,0,10.0
+wikipedia,Wikipedia Android,afp_full,5,100.0,0.0,0.0,0.0,40.204,180,0,0,0,9.5
+wikipedia,Wikipedia Android,afp_full,6,66.6667,0.0,0.0,38.1881,40.1583,156,5,2,2,8.5
+wikipedia,Wikipedia Android,afp_full,7,60.0,0.0,1.3072,49.9591,40.3067,153,3,1,1,8.5
+wikipedia,Wikipedia Android,afp_full,8,63.6364,25.0,1.7544,49.0756,40.2974,171,6,3,1,9.25
+wikipedia,Wikipedia Android,afp_full,9,50.0,33.3333,0.0,50.3061,40.2018,158,4,3,0,10.0
+wikipedia,Wikipedia Android,afp_full,10,75.0,0.0,1.1236,44.1093,40.2527,178,3,1,1,8.5
+wikipedia,Wikipedia Android,afp_full,11,61.5385,0.0,0.6098,47.3217,40.2647,164,7,2,3,8.2
+wikipedia,Wikipedia Android,afp_full,12,70.0,0.0,0.5464,50.4474,40.1016,183,6,1,2,8.0
+wikipedia,Wikipedia Android,afp_full,13,66.6667,0.0,0.4975,37.9122,40.1393,201,3,2,1,9.0
+wikipedia,Wikipedia Android,afp_full,14,66.6667,0.0,0.5714,30.1806,40.2514,175,2,2,0,10.0
+wikipedia,Wikipedia Android,afp_full,15,57.1429,0.0,1.2048,41.6512,40.1354,166,3,2,1,9.0
+wikipedia,Wikipedia Android,afp_full,16,66.6667,0.0,0.6135,46.8495,40.2516,163,5,2,1,9.0
+wikipedia,Wikipedia Android,afp_full,17,64.2857,40.0,0.0,40.8044,40.2509,175,7,5,0,10.0
+wikipedia,Wikipedia Android,afp_full,18,87.5,0.0,0.5747,19.8275,40.2133,174,1,1,0,10.0
+wikipedia,Wikipedia Android,afp_full,19,46.1538,28.5714,1.9802,43.9867,40.3618,202,9,5,2,9.14
+wikipedia,Wikipedia Android,afp_full,20,100.0,0.0,0.0,43.3372,40.1803,161,1,0,0,9.5
+wikipedia,Wikipedia Android,afp_full,21,71.4286,0.0,0.5917,50.4824,40.1806,169,5,2,0,10.0
+wikipedia,Wikipedia Android,afp_full,22,71.4286,0.0,1.1905,57.0985,40.1954,168,5,1,1,8.5
+wikipedia,Wikipedia Android,afp_full,23,66.6667,0.0,0.6803,33.461,40.2625,147,5,4,0,10.0
+wikipedia,Wikipedia Android,afp_full,24,57.1429,0.0,1.1429,35.4575,40.2699,175,4,3,0,10.0
+wikipedia,Wikipedia Android,afp_full,25,28.5714,0.0,1.2048,45.8284,40.2599,166,6,3,2,8.8
+wikipedia,Wikipedia Android,afp_full,26,40.0,0.0,0.6452,53.1016,40.2743,155,6,2,1,9.0
+wikipedia,Wikipedia Android,afp_full,27,33.3333,0.0,2.381,43.6674,40.1902,168,9,6,0,10.0
+wikipedia,Wikipedia Android,afp_full,28,14.2857,0.0,2.3121,46.404,40.2576,173,9,3,3,8.5
+wikipedia,Wikipedia Android,afp_full,29,66.6667,0.0,0.578,47.5198,40.2039,173,3,0,2,9.5
+wikipedia,Wikipedia Android,no_decay,0,50.0,20.0,0.5848,42.6484,45.2544,171,5,5,0,8.8
+wikipedia,Wikipedia Android,no_decay,1,50.0,0.0,0.6803,30.3672,40.5134,147,2,1,1,7.3
+wikipedia,Wikipedia Android,no_decay,2,40.0,16.6667,1.5625,42.3307,41.5898,192,7,2,4,6.8
+wikipedia,Wikipedia Android,no_decay,3,77.7778,0.0,0.0,41.3486,41.6825,176,3,2,0,8.8
+wikipedia,Wikipedia Android,no_decay,4,54.5455,0.0,1.4563,42.7676,42.0286,206,6,4,1,8.2
+wikipedia,Wikipedia Android,no_decay,5,62.5,0.0,1.0989,45.0813,41.6686,182,5,3,0,8.8
+wikipedia,Wikipedia Android,no_decay,6,28.5714,0.0,1.1561,37.969,42.3728,173,5,4,1,8.2
+wikipedia,Wikipedia Android,no_decay,7,71.4286,0.0,0.0,45.8697,40.7742,190,5,2,0,8.8
+wikipedia,Wikipedia Android,no_decay,8,33.3333,0.0,1.9355,31.7463,41.4282,155,4,2,2,7.3
+wikipedia,Wikipedia Android,no_decay,9,58.3333,0.0,2.1505,50.0884,41.0581,186,10,2,3,7.0
+wikipedia,Wikipedia Android,no_decay,10,50.0,0.0,0.6135,58.7817,40.9577,163,6,2,0,8.8
+wikipedia,Wikipedia Android,no_decay,11,42.8571,0.0,1.875,41.8247,41.2601,160,5,3,1,8.05
+wikipedia,Wikipedia Android,no_decay,12,76.9231,0.0,1.0753,43.6031,42.2813,186,4,3,0,8.8
+wikipedia,Wikipedia Android,no_decay,13,55.5556,0.0,1.2048,35.6119,40.7177,166,4,3,1,8.05
+wikipedia,Wikipedia Android,no_decay,14,66.6667,0.0,1.1561,49.2872,40.965,173,5,1,1,7.3
+wikipedia,Wikipedia Android,no_decay,15,77.7778,0.0,0.0,48.7467,42.7194,185,3,2,0,8.8
+wikipedia,Wikipedia Android,no_decay,16,57.1429,0.0,1.3605,32.5876,42.0323,147,3,3,0,8.8
+wikipedia,Wikipedia Android,no_decay,17,71.4286,0.0,0.5291,28.2536,41.9813,189,2,2,0,8.8
+wikipedia,Wikipedia Android,no_decay,18,25.0,33.3333,2.0408,39.7063,43.07,147,6,4,2,7.8
+wikipedia,Wikipedia Android,no_decay,19,66.6667,0.0,0.5988,41.6571,42.0304,167,6,2,2,7.3
+wikipedia,Wikipedia Android,no_decay,20,83.3333,0.0,0.6849,67.0638,40.3043,146,2,0,1,8.3
+wikipedia,Wikipedia Android,no_decay,21,73.3333,25.0,0.5405,42.1323,42.2604,185,6,3,1,8.05
+wikipedia,Wikipedia Android,no_decay,22,53.8462,0.0,0.5348,44.1632,41.5394,187,9,4,2,7.8
+wikipedia,Wikipedia Android,no_decay,23,75.0,0.0,1.25,48.4754,41.0706,160,3,2,0,8.8
+wikipedia,Wikipedia Android,no_decay,24,37.5,0.0,1.1765,45.1922,41.1936,170,7,5,0,8.8
+wikipedia,Wikipedia Android,no_decay,25,63.6364,0.0,0.0,40.7255,41.8782,180,5,4,0,8.8
+wikipedia,Wikipedia Android,no_decay,26,50.0,0.0,0.5587,44.0573,40.3971,179,3,1,1,7.3
+wikipedia,Wikipedia Android,no_decay,27,38.4615,12.5,1.8182,38.8208,44.4193,165,10,6,2,8.05
+wikipedia,Wikipedia Android,no_decay,28,66.6667,0.0,1.2195,43.962,41.0233,164,6,4,0,8.8
+wikipedia,Wikipedia Android,no_decay,29,62.5,0.0,0.0,50.4807,40.4779,206,4,1,2,6.8
+wikipedia,Wikipedia Android,no_threshold,0,83.3333,0.0,0.5988,34.8939,40.1892,167,3,2,0,10.0
+wikipedia,Wikipedia Android,no_threshold,1,55.5556,0.0,1.2121,48.7026,40.3153,165,6,4,0,10.0
+wikipedia,Wikipedia Android,no_threshold,2,42.8571,50.0,1.2422,31.2315,40.3313,161,4,4,0,10.0
+wikipedia,Wikipedia Android,no_threshold,3,83.3333,0.0,0.0,69.0027,40.2237,185,3,1,0,10.0
+wikipedia,Wikipedia Android,no_threshold,4,75.0,0.0,0.6494,46.391,40.2874,154,4,2,0,10.0
+wikipedia,Wikipedia Android,no_threshold,5,50.0,0.0,0.5319,46.2739,40.3582,188,5,4,0,10.0
+wikipedia,Wikipedia Android,no_threshold,6,57.1429,0.0,1.1299,36.1177,40.3422,177,3,3,0,10.0
+wikipedia,Wikipedia Android,no_threshold,7,40.0,11.1111,2.2989,38.7056,40.4927,174,10,9,0,10.0
+wikipedia,Wikipedia Android,no_threshold,8,77.7778,0.0,0.6667,46.1911,40.3367,150,5,2,0,10.0
+wikipedia,Wikipedia Android,no_threshold,9,70.0,33.3333,1.0753,50.3915,40.2781,186,6,3,0,10.0
+wikipedia,Wikipedia Android,no_threshold,10,75.0,0.0,0.6061,47.7011,40.2624,165,3,2,0,10.0
+wikipedia,Wikipedia Android,no_threshold,11,25.0,0.0,0.6135,39.8688,40.2734,163,4,3,0,10.0
+wikipedia,Wikipedia Android,no_threshold,12,70.0,0.0,0.5988,42.8481,40.1278,167,4,3,0,10.0
+wikipedia,Wikipedia Android,no_threshold,13,40.0,0.0,1.2048,39.3571,40.2141,166,6,3,0,10.0
+wikipedia,Wikipedia Android,no_threshold,14,77.7778,0.0,0.6098,39.6251,40.1629,164,2,2,0,10.0
+wikipedia,Wikipedia Android,no_threshold,15,60.0,0.0,1.0256,48.7462,40.2128,195,7,4,0,10.0
+wikipedia,Wikipedia Android,no_threshold,16,61.5385,20.0,1.0811,47.4193,40.3695,185,8,5,0,10.0
+wikipedia,Wikipedia Android,no_threshold,17,50.0,0.0,0.0,25.9593,40.1778,166,1,1,0,10.0
+wikipedia,Wikipedia Android,no_threshold,18,50.0,0.0,1.0309,46.8883,40.2149,194,9,6,0,10.0
+wikipedia,Wikipedia Android,no_threshold,19,100.0,0.0,0.0,60.9536,40.1943,169,2,0,0,9.5
+wikipedia,Wikipedia Android,no_threshold,20,71.4286,0.0,0.5714,48.1402,40.2482,175,3,2,0,10.0
+wikipedia,Wikipedia Android,no_threshold,21,63.1579,0.0,0.5405,40.9479,40.4389,185,8,7,0,10.0
+wikipedia,Wikipedia Android,no_threshold,22,66.6667,0.0,0.0,52.5687,40.1998,171,6,2,0,10.0
+wikipedia,Wikipedia Android,no_threshold,23,71.4286,0.0,0.6061,47.8368,40.2367,165,3,2,0,10.0
+wikipedia,Wikipedia Android,no_threshold,24,63.6364,50.0,1.3245,46.7327,40.1492,151,7,4,0,10.0
+wikipedia,Wikipedia Android,no_threshold,25,41.6667,0.0,2.6882,41.9162,40.2543,186,10,7,0,10.0
+wikipedia,Wikipedia Android,no_threshold,26,42.8571,0.0,0.5618,45.1053,40.3222,178,5,4,0,10.0
+wikipedia,Wikipedia Android,no_threshold,27,70.0,66.6667,0.0,47.9254,40.0984,177,5,3,0,10.0
+wikipedia,Wikipedia Android,no_threshold,28,55.5556,0.0,0.5319,50.6312,40.1678,188,6,4,0,10.0
+wikipedia,Wikipedia Android,no_threshold,29,57.1429,0.0,1.3514,45.8664,40.3322,148,7,3,0,10.0
+wikipedia,Wikipedia Android,no_audit,0,84.6154,100.0,1.227,37.3981,40.2093,163,2,2,0,7.0
+wikipedia,Wikipedia Android,no_audit,1,50.0,0.0,0.0,47.9165,40.1733,157,8,3,0,7.0
+wikipedia,Wikipedia Android,no_audit,2,50.0,20.0,1.0989,44.8356,40.2226,182,6,3,2,5.8
+wikipedia,Wikipedia Android,no_audit,3,81.8182,0.0,0.0,51.4392,40.2189,172,3,1,1,5.5
+wikipedia,Wikipedia Android,no_audit,4,100.0,0.0,0.0,0.0,40.1825,184,0,0,0,6.5
+wikipedia,Wikipedia Android,no_audit,5,65.0,0.0,2.4096,39.0103,40.2848,166,9,5,2,6.14
+wikipedia,Wikipedia Android,no_audit,6,62.5,0.0,0.6494,36.9085,40.426,154,3,3,0,7.0
+wikipedia,Wikipedia Android,no_audit,7,84.6154,0.0,0.6667,41.7269,40.262,150,3,2,0,7.0
+wikipedia,Wikipedia Android,no_audit,8,50.0,0.0,0.5464,47.4208,40.1272,183,3,1,1,5.5
+wikipedia,Wikipedia Android,no_audit,9,40.0,66.6667,0.5848,46.9646,40.3041,171,5,3,0,7.0
+wikipedia,Wikipedia Android,no_audit,10,44.4444,20.0,1.1561,46.9322,40.2893,173,6,4,1,6.4
+wikipedia,Wikipedia Android,no_audit,11,50.0,0.0,0.5618,53.1067,40.1335,178,3,1,2,5.0
+wikipedia,Wikipedia Android,no_audit,12,40.0,0.0,0.7092,46.429,40.2001,141,5,1,2,5.0
+wikipedia,Wikipedia Android,no_audit,13,66.6667,66.6667,1.1905,41.2441,40.2046,168,4,3,0,7.0
+wikipedia,Wikipedia Android,no_audit,14,92.3077,0.0,0.5435,52.4689,40.1309,184,4,0,1,6.5
+wikipedia,Wikipedia Android,no_audit,15,45.4545,0.0,2.5157,52.9318,40.1387,159,8,1,5,4.5
+wikipedia,Wikipedia Android,no_audit,16,87.5,0.0,0.641,54.1805,40.2343,156,3,1,0,7.0
+wikipedia,Wikipedia Android,no_audit,17,55.5556,0.0,1.6575,49.3139,40.1885,181,7,4,0,7.0
+wikipedia,Wikipedia Android,no_audit,18,60.0,0.0,0.0,50.3335,40.2189,159,3,2,0,7.0
+wikipedia,Wikipedia Android,no_audit,19,33.3333,0.0,1.1976,39.6594,40.2437,167,4,3,1,6.25
+wikipedia,Wikipedia Android,no_audit,20,75.0,0.0,0.5556,46.9915,40.2104,180,6,3,0,7.0
+wikipedia,Wikipedia Android,no_audit,21,36.3636,0.0,2.9586,40.3076,40.3108,169,8,6,1,6.57
+wikipedia,Wikipedia Android,no_audit,22,70.5882,20.0,1.0471,45.1522,40.2289,191,7,3,2,5.8
+wikipedia,Wikipedia Android,no_audit,23,85.7143,0.0,0.5587,43.7785,40.2507,179,3,1,0,7.0
+wikipedia,Wikipedia Android,no_audit,24,60.0,0.0,0.5917,44.1404,40.4132,169,6,3,1,6.25
+wikipedia,Wikipedia Android,no_audit,25,76.9231,0.0,1.1905,48.5265,40.0646,168,5,2,1,6.0
+wikipedia,Wikipedia Android,no_audit,26,100.0,0.0,0.0,76.1386,40.1561,172,1,0,0,6.5
+wikipedia,Wikipedia Android,no_audit,27,77.7778,0.0,0.641,56.6576,40.2548,156,5,1,1,5.5
+wikipedia,Wikipedia Android,no_audit,28,50.0,0.0,1.9868,46.5832,40.2172,151,7,2,3,5.2
+wikipedia,Wikipedia Android,no_audit,29,66.6667,0.0,1.227,45.3677,40.2735,163,5,3,0,5.0
+wikipedia,Wikipedia Android,afp_disabled,0,62.5,0.0,0.0,56.7238,40.2803,154,5,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,1,55.5556,0.0,0.0,59.2457,40.2657,150,9,0,0,6.5
+wikipedia,Wikipedia Android,afp_disabled,2,33.3333,0.0,1.2346,43.5506,40.2158,162,4,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,3,75.0,0.0,0.5464,55.8483,40.3176,183,7,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,4,80.0,0.0,1.0989,51.1621,40.1258,182,4,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,5,0.0,0.0,1.1834,42.7,40.1573,169,5,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,6,72.7273,66.6667,1.1905,49.1119,40.1771,168,5,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,7,50.0,0.0,1.8072,46.8387,40.2064,166,5,0,0,6.5
+wikipedia,Wikipedia Android,afp_disabled,8,81.8182,0.0,0.6944,51.7806,40.3282,144,4,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,9,57.1429,0.0,0.5525,55.2095,40.3313,181,4,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,10,62.5,0.0,0.0,57.2005,40.2703,195,6,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,11,30.0,0.0,2.4096,43.3073,40.2205,166,8,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,12,71.4286,0.0,0.6329,46.336,40.2289,158,2,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,13,85.7143,0.0,0.5917,39.8194,40.2409,169,1,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,14,80.0,50.0,1.1834,57.0166,40.1248,169,3,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,15,75.0,0.0,0.5405,60.079,40.2092,185,2,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,16,75.0,0.0,0.9524,55.2285,40.2334,210,7,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,17,33.3333,16.6667,2.0513,47.9042,40.2195,195,7,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,18,70.0,0.0,1.0695,50.5322,40.1364,187,6,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,19,42.8571,0.0,1.6304,50.1613,40.1817,184,7,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,20,70.0,0.0,0.565,62.9615,40.1223,177,6,0,0,6.5
+wikipedia,Wikipedia Android,afp_disabled,21,75.0,0.0,0.5155,51.6539,40.1394,194,6,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,22,50.0,0.0,0.625,50.561,40.1509,160,5,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,23,40.0,0.0,1.1834,45.3281,40.1355,169,4,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,24,88.8889,0.0,0.5376,58.8235,40.2483,186,2,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,25,63.6364,0.0,2.2989,50.2589,40.2819,174,4,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,26,69.2308,25.0,2.4845,48.6102,40.0098,161,4,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,27,36.3636,28.5714,1.1364,46.9411,40.2039,176,7,0,0,6.5
+wikipedia,Wikipedia Android,afp_disabled,28,55.5556,25.0,0.5848,47.3691,40.2274,171,5,0,0,8.5
+wikipedia,Wikipedia Android,afp_disabled,29,76.9231,0.0,1.227,52.9861,40.2306,163,4,0,0,8.5

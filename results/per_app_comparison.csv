@@ -1,0 +1,7 @@
+app_id,config_id,defect_detection_rate,repeated_incident_rate,stale_artifact_incidents,mttr_minutes,test_suite_minutes,governance_score
+fenix,afp_disabled,63.646,6.82,0.83,53.276,95.968,8.233
+fenix,afp_full,62.265,8.749,0.979,46.552,96.113,8.948
+signal,afp_disabled,57.913,1.811,1.285,48.612,54.599,8.3
+signal,afp_full,59.768,1.806,1.035,44.949,54.65,9.085
+wikipedia,afp_disabled,60.65,7.063,1.018,51.175,40.207,8.233
+wikipedia,afp_full,62.066,4.23,0.873,42.279,40.236,9.246

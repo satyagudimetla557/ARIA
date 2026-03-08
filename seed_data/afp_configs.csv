@@ -1,0 +1,6 @@
+config_id,description,decay_lambda,confidence_threshold,audit_logging,bounded_updates,max_weight_cap,human_approval_threshold
+afp_full,AFP-Full (all components active),0.1,0.75,true,true,1.0,0.90
+no_decay,No Decay (lambda=0),0.0,0.75,true,true,1.0,0.90
+no_threshold,No Confidence Threshold,0.1,0.0,true,true,1.0,0.90
+no_audit,No Audit Logging,0.1,0.75,false,true,1.0,0.90
+afp_disabled,AFP-Disabled (baseline),null,null,false,false,null,null

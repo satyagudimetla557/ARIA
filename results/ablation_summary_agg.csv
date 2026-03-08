@@ -1,0 +1,6 @@
+config_id,defect_detection_rate_mean,defect_detection_rate_ci95,repeated_incident_rate_mean,repeated_incident_rate_ci95,stale_artifact_incidents_mean,stale_artifact_incidents_ci95,mttr_minutes_mean,mttr_minutes_ci95,test_suite_minutes_mean,test_suite_minutes_ci95,governance_score_mean,governance_score_ci95
+afp_disabled,60.736,3.318,5.232,2.543,1.044,0.151,51.021,1.479,63.591,4.978,8.256,0.138
+afp_full,61.366,3.19,4.928,2.214,0.962,0.141,44.593,1.638,63.666,4.989,9.093,0.133
+no_audit,62.412,3.504,7.783,3.657,0.966,0.155,46.656,1.663,63.665,4.986,5.933,0.189
+no_decay,61.144,2.847,3.491,1.761,0.965,0.116,45.426,1.302,66.105,5.248,7.896,0.135
+no_threshold,63.355,2.87,6.034,2.853,0.932,0.137,45.164,1.374,63.707,4.992,9.989,0.016

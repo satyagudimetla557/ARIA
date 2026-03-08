@@ -1,0 +1,4 @@
+app_id,app_name,repo,gradle_modules,deploys_per_week,ci_runs_per_week,ci_failure_rate,stale_artifact_rate,interface_mismatch_rate,regression_gap_rate,exogenous_rate,baseline_risk_weight,test_pool_size,tests_per_module_mean,tests_per_module_std
+signal,Signal Android,signalapp/Signal-Android,62,2,110,0.072,0.043,0.031,0.021,0.018,0.30,8420,136,42
+fenix,Firefox for Android (Fenix),mozilla-mobile/fenix,98,4,230,0.094,0.036,0.058,0.027,0.022,0.30,14800,151,55
+wikipedia,Wikipedia Android,wikimedia/apps-android-wikipedia,54,2,85,0.061,0.038,0.024,0.019,0.014,0.30,6210,115,38

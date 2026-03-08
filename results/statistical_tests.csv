@@ -1,0 +1,7 @@
+metric,mean_afp_full,mean_afp_disabled,pct_change,wilcoxon_stat,p_value,significant_p05,significant_p01
+defect_detection_rate,61.366,60.736,1.0,1871.5,0.857247,False,False
+repeated_incident_rate,4.928,5.232,-5.8,280.0,0.992869,False,False
+stale_artifact_incidents,0.962,1.044,-7.9,1874.0,0.726705,False,False
+mttr_minutes,44.593,51.021,-12.6,527.0,0.0,True,True
+test_suite_minutes,63.666,63.591,0.1,911.0,5e-06,True,True
+governance_score,9.093,8.256,10.1,181.0,0.0,True,True

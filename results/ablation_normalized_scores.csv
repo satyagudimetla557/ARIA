@@ -1,0 +1,6 @@
+config_id,defect_detection_rate_norm_score,repeated_incident_rate_norm_score,stale_artifact_incidents_norm_score,mttr_minutes_norm_score,test_suite_minutes_norm_score,governance_score_norm_score
+afp_disabled,0.0,0.0,0.0,0.0,0.0,0.0
+afp_full,0.2405,0.1746,0.7321,1.0,0.0298,0.483
+no_audit,0.6399,0.0,0.6964,0.6791,0.0294,0.0
+no_decay,0.1558,1.0,0.7054,0.8704,1.0,0.0
+no_threshold,1.0,0.0,1.0,0.9112,0.0461,1.0
